@@ -59,6 +59,7 @@
                 <button onclick="setLanguage('de')" class="px-2.5 py-1 text-xs rounded font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 transition lang-btn" id="btn-de">DE</button>
                 <button onclick="setLanguage('ru')" class="px-2.5 py-1 text-xs rounded font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 transition lang-btn" id="btn-ru">RU</button>
                 <button onclick="setLanguage('zh')" class="px-2.5 py-1 text-xs rounded font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 transition lang-btn" id="btn-zh">中文</button>
+                <button onclick="setLanguage('ja')" class="px-2.5 py-1 text-xs rounded font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 transition lang-btn" id="btn-ja">日本語</button>
             </div>
         </div>
     </header>
@@ -139,7 +140,7 @@
                     </div>
                 </div>
 
-                <!-- Carte 3 : Promenade des Anglais & Plages | Photo : Office de Tourisme Nice Côte d’Azur -->
+                <!-- Carte 3 : Promenade des Anglais & Plages -->
                 <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-md transition flex flex-col justify-between group">
                     <div>
                         <div class="relative h-48 overflow-hidden bg-slate-200">
@@ -164,7 +165,7 @@
                     </div>
                 </div>
 
-                <!-- Carte 4 : Colline du Château | Photo : Tour Azur -->
+                <!-- Carte 4 : Colline du Château -->
                 <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-md transition flex flex-col justify-between group">
                     <div>
                         <div class="relative h-48 overflow-hidden bg-slate-200">
@@ -213,7 +214,6 @@
                         </a>
                     </div>
                 </div>
-
 
                 <!-- Carte 7 : Rue piétonne Masséna -->
                 <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-md transition flex flex-col justify-between group">
@@ -458,74 +458,74 @@
             </div>
         </section>
 
-		<!-- SECTION AGENDA & ACTIVITÉS DU MOIS (NICE À GRASSE) -->
-<section id="agenda-section" class="space-y-8">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-        <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-azure-600 bg-azure-50 px-3 py-1 rounded-full">
-                Côte d'Azur • Littoral & arrière-pays
-            </span>
-            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-2 flex items-center">
-                <i class="fa-solid fa-calendar-days text-azure-600 mr-3"></i>
-                <span data-i18n="sec_agenda">Agenda & Activités du Mois</span>
-            </h2>
-        </div>
-        <!-- Sélecteur manuel optionnel pour explorer d'autres mois -->
-        <div class="flex items-center gap-2">
-            <label for="month-selector" class="text-xs font-medium text-slate-500">Mois affiché :</label>
-            <select id="month-selector" onchange="renderMonthlyEvents(parseInt(this.value))" class="bg-white border border-slate-200 text-slate-700 text-sm rounded-xl px-3 py-2 shadow-sm focus:outline-none focus:ring-2 focus:ring-azure-500">
-                <option value="0">Janvier</option>
-                <option value="1">Février</option>
-                <option value="2">Mars</option>
-                <option value="3">Avril</option>
-                <option value="4">Mai</option>
-                <option value="5">Juin</option>
-                <option value="6">Juillet</option>
-                <option value="7">Août</option>
-                <option value="8">Septembre</option>
-                <option value="9">Octobre</option>
-                <option value="10">Novembre</option>
-                <option value="11">Décembre</option>
-            </select>
-        </div>
-        <a href="https://www.explorenicecotedazur.com/evenements/agenda-de-tous-les-evenements/" target="_blank" rel="noopener"
-           class="inline-flex items-center gap-2 bg-amber-400 text-slate-900 font-semibold text-sm px-4 py-2 rounded-xl shadow hover:bg-amber-300 transition">
-            <i class="fa-solid fa-calendar-days"></i> Voir l’agenda en direct
-        </a>
-        <a href="https://www.explorenicecotedazur.com/evenements/agenda-des-evenements-sportifs/" target="_blank" rel="noopener noreferrer"
-           class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-900 font-semibold text-sm px-4 py-2 rounded-xl shadow-sm hover:bg-emerald-200 transition">
-            <i class="fa-solid fa-trophy"></i> Calendrier sportif officiel
-        </a>
-
-    </div>
-
-    <!-- SOUS-SECTION DYNAMIQUE : FESTIVALS & ÉVÉNEMENTS DU MOIS EN COURS -->
-    <div class="bg-gradient-to-br from-slate-900 via-azure-900 to-slate-800 rounded-3xl p-6 md:p-8 text-white shadow-lg relative overflow-hidden">
-        <div class="relative z-10">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
-                <div class="flex items-center gap-3">
-                    <span class="flex h-3 w-3 relative">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-3 w-3 bg-amber-500"></span>
+        <!-- SECTION AGENDA & ACTIVITÉS DU MOIS (NICE À GRASSE) -->
+        <section id="agenda-section" class="space-y-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-azure-600 bg-azure-50 px-3 py-1 rounded-full">
+                        Côte d'Azur • Littoral & arrière-pays
                     </span>
-                    <h3 class="text-xl md:text-2xl font-bold">
-                        À l'affiche en <span id="current-month-name" class="text-amber-400 underline decoration-amber-400/40 underline-offset-4">...</span>
-                    </h3>
+                    <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-2 flex items-center">
+                        <i class="fa-solid fa-calendar-days text-azure-600 mr-3"></i>
+                        <span data-i18n="sec_agenda">Agenda & Activités du Mois</span>
+                    </h2>
                 </div>
-                <span class="text-xs bg-white/10 backdrop-blur-md px-3 py-1 rounded-full text-azure-200 border border-white/10">
-                    De Nice à l’arrière-pays
-                </span>
+                <!-- Sélecteur manuel optionnel pour explorer d'autres mois -->
+                <div class="flex items-center gap-2">
+                    <label for="month-selector" class="text-xs font-medium text-slate-500">Mois affiché :</label>
+                    <select id="month-selector" class="bg-white border border-slate-200 text-slate-700 text-sm rounded-xl px-3 py-2 shadow-sm focus:outline-none focus:ring-2 focus:ring-azure-500">
+                        <option value="0">Janvier</option>
+                        <option value="1">Février</option>
+                        <option value="2">Mars</option>
+                        <option value="3">Avril</option>
+                        <option value="4">Mai</option>
+                        <option value="5">Juin</option>
+                        <option value="6">Juillet</option>
+                        <option value="7">Août</option>
+                        <option value="8">Septembre</option>
+                        <option value="9">Octobre</option>
+                        <option value="10">Novembre</option>
+                        <option value="11">Décembre</option>
+                    </select>
+                </div>
+                <a href="https://www.explorenicecotedazur.com/evenements/agenda-de-tous-les-evenements/" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 bg-amber-400 text-slate-900 font-semibold text-sm px-4 py-2 rounded-xl shadow hover:bg-amber-300 transition">
+                    <i class="fa-solid fa-calendar-days"></i> Voir l’agenda en direct
+                </a>
+                <a href="https://www.explorenicecotedazur.com/evenements/agenda-des-evenements-sportifs/" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-900 font-semibold text-sm px-4 py-2 rounded-xl shadow-sm hover:bg-emerald-200 transition">
+                    <i class="fa-solid fa-trophy"></i> Calendrier sportif officiel
+                </a>
             </div>
 
-            <p class="text-xs text-azure-100/90 mb-4">Sélection d’événements sportifs sur la Côte d’Azur. Les dates indiquées comme « à confirmer » ne sont pas encore publiées officiellement ; consultez le calendrier sportif pour les mises à jour.</p>
-            <!-- Conteneur rempli automatiquement par JavaScript selon le mois -->
-            <div id="monthly-events-grid" class="grid md:grid-cols-3 gap-4">
-                <!-- Les cartes du mois en cours s'injectent ici -->
-            </div>
-        </div>
-    </div>
+            <!-- SOUS-SECTION DYNAMIQUE : FESTIVALS & ÉVÉNEMENTS DU MOIS EN COURS -->
+            <div class="bg-gradient-to-br from-slate-900 via-azure-900 to-slate-800 rounded-3xl p-6 md:p-8 text-white shadow-lg relative overflow-hidden">
+                <div class="relative z-10">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+                        <div class="flex items-center gap-3">
+                            <span class="flex h-3 w-3 relative">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-3 w-3 bg-amber-500"></span>
+                            </span>
+                            <h3 class="text-xl md:text-2xl font-bold">
+                                À l'affiche en <span id="current-month-name" class="text-amber-400 underline decoration-amber-400/40 underline-offset-4">...</span>
+                            </h3>
+                        </div>
+                        <span class="text-xs bg-white/10 backdrop-blur-md px-3 py-1 rounded-full text-azure-200 border border-white/10">
+                            De Nice à l’arrière-pays
+                        </span>
+                    </div>
 
-           <!-- SECTION INFOS PRATIQUES -->
+                    <p class="text-xs text-azure-100/90 mb-4">Sélection d’événements sportifs sur la Côte d’Azur. Les dates indiquées comme « à confirmer » ne sont pas encore publiées officiellement ; consultez le calendrier sportif pour les mises à jour.</p>
+                    <!-- Conteneur rempli automatiquement par JavaScript selon le mois -->
+                    <div id="monthly-events-grid" class="grid md:grid-cols-3 gap-4">
+                        <!-- Les cartes du mois en cours s'injectent ici -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION INFOS PRATIQUES -->
         <section class="bg-azure-900 text-white rounded-3xl p-8 shadow-lg">
             <h2 class="text-2xl font-bold mb-4 flex items-center">
                 <i class="fa-solid fa-circle-info text-azure-400 mr-3"></i> <span data-i18n="sec_practical">Infos pratiques depuis votre logement</span>
@@ -568,7 +568,7 @@
         <p data-i18n="footer_text">Rue Benoît Bunico, Vieux Nice • Créé avec soin pour rendre votre séjour inoubliable ☀️</p>
     </footer>
 
-    <!-- SCRIPT DE TRADUCTION INSTANTANÉE -->
+    <!-- SCRIPT DE TRADUCTION INSTANTANÉE & AGENDA -->
     <script>
         const translations = {
             fr: {
@@ -577,6 +577,7 @@
                 hero_title: "Votre Séjour Inoubliable à Nice",
                 hero_subtitle: "Toutes les activités, plages, marchés et bonnes adresses sont calculés à pied depuis votre logement.",
                 sec_activities: "À pied depuis votre logement",
+                sec_agenda: "Agenda & Activités du Mois",
                 tag_gastronomy: "Gastronomie & Ruelles",
                 tag_coup_coeur: "Coup de cœur • Pan Bagnat",
                 tag_culture: "Culture & Marché",
@@ -675,6 +676,7 @@
                 hero_title: "Your Unforgettable Stay in Nice",
                 hero_subtitle: "All activities, beaches, markets and great local addresses measured on foot from Rue Benoît Bunico.",
                 sec_activities: "Walking Distances from Rue Benoît Bunico",
+                sec_agenda: "Agenda & Activities of the Month",
                 tag_gastronomy: "Gastronomy & Alleys",
                 tag_coup_coeur: "Local Favorite • Pan Bagnat",
                 tag_culture: "Culture & Market",
@@ -773,6 +775,7 @@
                 hero_title: "Il Tuo Soggiorno Indimenticabile a Nizza",
                 hero_subtitle: "Tutte le attività, spiagge, mercati e ottimi indirizzi calcolati a piedi da Rue Benoît Bunico.",
                 sec_activities: "A piedi da Rue Benoît Bunico",
+                sec_agenda: "Agenda ed Eventi del Mese",
                 tag_gastronomy: "Gastronomia e Vicoli",
                 tag_coup_coeur: "Consigliato • Pan Bagnat",
                 tag_culture: "Cultura e Mercato",
@@ -871,6 +874,7 @@
                 hero_title: "Su Estancia Inolvidable en Niza",
                 hero_subtitle: "Todas las actividades, playas, mercados y buenas direcciones calculadas a pie desde la calle Benoît Bunico.",
                 sec_activities: "A pie desde Rue Benoît Bunico",
+                sec_agenda: "Agenda y Actividades del Mes",
                 tag_gastronomy: "Gastronomía y Callejuelas",
                 tag_coup_coeur: "Favorito • Pan Bagnat",
                 tag_culture: "Cultura y Mercado",
@@ -969,6 +973,7 @@
                 hero_title: "Ihr unvergesslicher Aufenthalt in Nizza",
                 hero_subtitle: "Alle Aktivitäten, Strände, Märkte und Tipps zu Fuß ab der Rue Benoît Bunico berechnet.",
                 sec_activities: "Zu Fuß ab der Rue Benoît Bunico",
+                sec_agenda: "Veranstaltungen & Aktivitäten des Monats",
                 tag_gastronomy: "Gastronomie & Gassen",
                 tag_coup_coeur: "Geheimtipp • Pan Bagnat",
                 tag_culture: "Kultur & Markt",
@@ -1015,7 +1020,7 @@
                 dist_2min_150: "2 Min. zu Fuß (150 m)",
                 dist_3min_250: "Etwa 7 Min. zu Fuß",
                 dist_4min_300: "Etwa 6 Min. zu Fuß",
-                dist_8min_650: "Etwa 4 min. zu Fuß",
+                dist_8min_650: "Etwa 4 Min. zu Fuß",
                 tag_streetfood: "Pan Bagnat • Nizzaer Spezialitäten",
                 tag_bistro: "Traditionsbistro • Rue Droite",
                 tag_favola: "Italienische Küche & Frische Pasta",
@@ -1067,6 +1072,7 @@
                 hero_title: "Ваш незабываемый отдых в Ницце",
                 hero_subtitle: "Все развлечения, пляжи, рынки и лучшие места в пешей доступности от улицы Бенуа Бюнико (Rue Benoît Bunico).",
                 sec_activities: "Пешком от Rue Benoît Bunico",
+                sec_agenda: "Афиша и события месяца",
                 tag_gastronomy: "Гастрономия и улочки",
                 tag_coup_coeur: "Рекомендуем • Пан-банья",
                 tag_culture: "Культура и рынок",
@@ -1113,7 +1119,7 @@
                 dist_2min_150: "2 мин пешком (150 м)",
                 dist_3min_250: "Около 7 мин пешком",
                 dist_4min_300: "Около 6 мин пешком",
-                dist_8min_650: "Около 8 мин пешком",
+                dist_8min_650: "Около 4 мин пешком",
                 tag_streetfood: "Пан-банья • Нисские блюда",
                 tag_bistro: "Историческое бистро • Rue Droite",
                 tag_favola: "Итальянская кухня и паста",
@@ -1165,6 +1171,7 @@
                 hero_title: "您在尼斯的难忘假期",
                 hero_subtitle: "从 Benoît Bunico 街出发步行可达的所有景点、海滩、集市与地道好去处。",
                 sec_activities: "从 Rue Benoît Bunico 步行距离",
+                sec_agenda: "当月活动指南",
                 tag_gastronomy: "美食与老街",
                 tag_coup_coeur: "强力推荐 • 尼斯三明治",
                 tag_culture: "文化与集市",
@@ -1203,7 +1210,7 @@
                 card5_title: "马塞纳广场与帕永绿带公园",
                 card5_desc: "拥有清凉水镜广场的大型城市公园，紧邻标志性的马塞纳广场及主要商业购物街。",
                 card6_title: "加里波第广场与林皮亚港",
-                card6_desc: "深受当地人喜爱的活力街区，拥有阳光露台、葡萄酒吧、古董店以及停泊 en 港口的彩色传统木船。",
+                card6_desc: "深受当地人喜爱的活力街区，拥有阳光露台、葡萄酒吧、古董店以及停泊在港口的彩色传统木船。",
                 sec_food: "精选餐厅与特色美食",
                 sec_food_sub: "Rue Benoît Bunico 周边不容错过的地道尼斯风味与意大利美食小馆。",
                 dist_1min_70: "步行约 6 分钟",
@@ -1211,7 +1218,7 @@
                 dist_2min_150: "步行 2 分钟 (150米)",
                 dist_3min_250: "步行约 7 分钟",
                 dist_4min_300: "步行约 6 分钟",
-                dist_8min_650: "步行约 8 分钟",
+                dist_8min_650: "步行约 4 分钟",
                 tag_streetfood: "Pan Bagnat • 尼斯特色美食",
                 tag_bistro: "百年家族老店 • Rue Droite",
                 tag_favola: "意式风味与鲜制意面",
@@ -1244,7 +1251,7 @@
                 ev2_title: "尼斯博物馆与歌剧院",
                 ev2_desc: "参观马蒂斯博物馆和夏加尔博物馆的限时特展，或前往距离公寓仅几步之遥的尼斯歌剧院欣赏精彩演出。",
                 ev3_title: "戛纳与海岛休闲之旅",
-                ev3_desc: "沿着克鲁瓦塞特大道追寻明星 Footprints，游览老城叙凯 (Le Suquet)，然后搭乘快艇前往圣玛格丽特岛享受宁静避世时光。",
+                ev3_desc: "沿着克鲁瓦塞特大道追寻明星足迹，游览老城叙凯 (Le Suquet)，然后搭乘快艇前往圣玛格丽特岛享受宁静避世时光。",
                 sec_practical: "Rue Benoît Bunico 周边实用信息",
                 trans_title: "<i class=\"fa-solid fa-tram mr-2\"></i> 交通出行 (3至6分钟)",
                 trans_desc: "步行 3 分钟至电车 L1 线 (Cathédrale - Vieille Ville 站) 可达火车站；步行 6 分钟至 L2 线 (Garibaldi 站) 可直达机场。",
@@ -1256,16 +1263,117 @@
                 help_title: "<i class=\"fa-solid fa-phone mr-2\"></i> 紧急求助 / 帮助",
                 help_desc: "如果您对公寓有任何疑问或需求，请随时通过 Booking/Airbnb 消息直接与我们联系！",
                 footer_text: "Rue Benoît Bunico, 老尼斯 • 用心打造您的难忘假期 ☀️"
+            },
+            ja: {
+                top_title: "限定ガイド - Rue Benoît Bunico",
+                hero_badge: "<i class=\"fa-solid fa-location-dot mr-1.5\"></i> 出発地：Rue Benoît Bunico • ニース旧市街",
+                hero_title: "ニースでの忘れられない滞在",
+                hero_subtitle: "観光スポット、ビーチ、市場、おすすめ店はすべて Rue Benoît Bunico からの徒歩時間を掲載しています。",
+                sec_activities: "Rue Benoît Bunico からの徒歩ルート",
+                sec_agenda: "今月のイベント＆お出かけガイド",
+                tag_gastronomy: "グルメ＆路地",
+                tag_coup_coeur: "イチオシ • パン・バニャ",
+                tag_culture: "文化＆市場",
+                tag_relax: "リラックス＆海",
+                tag_view: "絶景パノラマ",
+                tag_shopping: "ショッピング＆公園",
+                tag_port: "ナイトライフ＆港",
+                tag_pedestrian: "ショッピング＆散策",
+                dist_pedestrian: "徒歩約14分",
+                card_pedestrian_title: "マセナ歩行者天国（Rue Masséna）",
+                card_pedestrian_desc: "マセナ広場からコングレ通りにかけて広がるニース中心部のショッピングエリア。ショップやカフェ、テラスが並び、散策にぴったりです。",
+                tag_galeries: "百貨店 • ショッピング",
+                dist_galeries: "徒歩約12分",
+                card_galeries_title: "ギャラリー・ラファイエット ニース・マセナ",
+                card_galeries_desc: "マセナ広場近くのジャン・メドサン大通り6番地にある老舗百貨店。ファッション、コスメ、雑貨などがそろいます。",
+                dist_0min: "徒歩約1分",
+                dist_1min: "徒歩1分（80m）",
+                dist_2min: "徒歩約4分",
+                dist_4min: "徒歩約6分",
+                dist_5min: "徒歩約12〜15分（上り坂）",
+                dist_6min: "徒歩約9分",
+                dist_8min: "目的地により徒歩約9〜12分",
+                btn_maps: "Googleマップで経路を見る",
+                btn_maps_garibaldi: "ガリバルディ広場（マップ）",
+                btn_maps_port: "ランピア港（マップ）",
+                card4_title: "ニース旧市街の中心＆ロセッティ広場",
+                card4_desc: "歴史地区のど真ん中です。伝統のソッカやパニス、すぐそばのロセッティ広場で人気の自家製ジェラートを味わってみてください。",
+                card_felix_title: "Chez Félix — 本場のパン・バニャ",
+                card_felix_desc: "アパートからすぐ。本格的なニース風サンドイッチ「パン・バニャ」を楽しめる定番店で、ビーチへのテイクアウトにも最適です。",
+                card1_title: "サレヤ通りとマルシェ",
+                card1_desc: "海へ向かってすぐ。色鮮やかな花市やプロヴァンス食材の屋台、月曜のアンティーク市で知られています。",
+                card3_title: "プロムナード・デ・ザングレ＆ビーチ",
+                card3_desc: "サレヤ通りを抜ければすぐ海岸へ。アンジェ湾の玉砂利ビーチや名物の青いチェアが広がります。",
+                card2_title: "城跡公園（Colline du Château）＆滝",
+                card2_desc: "アンジェ湾、旧市街のオレンジ屋根、港を一望できる絶景スポット。ルサージュ階段または無料エレベーターでアクセスできます。",
+                card5_title: "マセナ広場＆プロムナード・デュ・パイヨン",
+                card5_desc: "水鏡が涼しげな都市公園と、象徴的なマセナ広場、メインの買い物通りへつながるエリアです。",
+                card6_title: "ガリバルディ広場＆ランピア港",
+                card6_desc: "日当たりの良いテラス席、ワインバー、骨董店、港に浮かぶカラフルな伝統船が魅力のローカルに人気のエリアです。",
+                sec_food: "おすすめレストラン＆ニース名物",
+                sec_food_sub: "本場のニース料理やイタリアンを味わえる、周辺の人気スポットです。",
+                dist_1min_70: "徒歩約6分",
+                dist_1min_90: "徒歩約2分",
+                dist_2min_150: "徒歩2分（150m）",
+                dist_3min_250: "徒歩約7分",
+                dist_4min_300: "徒歩約6分",
+                dist_8min_650: "徒歩約4分",
+                tag_streetfood: "パン・バニャ • ニース名物",
+                tag_bistro: "老舗ビストロ • Rue Droite",
+                tag_favola: "イタリア料理＆生パスタ",
+                tag_dipiu: "ピザ＆海辺のテラス",
+                tag_voglia: "活気あるトラットリア",
+                resto1_title: "Chez Félix — 本場のパン・バニャ",
+                resto1_desc: "ジャン・ジョレス大通りにある家族経営の定番店。注文後に作るボリューム満点のパン・バニャのほか、ピサラディエールやフダンソウのタルト、ファルシも人気です。",
+                resto2_title: "Chez Acchiardo（1927年創業）",
+                resto2_desc: "アパートから2筋先にある伝説的ビストロ。牛肉の煮込み（ドーヴ）、ニース風ラビオリ、自家製ニョッキが楽しめます。事前予約がおすすめです。",
+                resto3_title: "Favola — イタリアの味わい",
+                resto3_desc: "アパートからすぐの温かく上品な空間で、自家製生パスタやクリーミーなリゾット、イタリアの郷土料理を味わえます。",
+                resto4_title: "Di Piu — 海を望むテラス",
+                resto4_desc: "サレヤ通りのすぐ下、アンジェ湾に面したロケーション。地中海を眺めながら薪窯ピザやサラダ、前菜を楽しめます。",
+                resto5_title: "Voglia — サレヤ通り",
+                resto5_desc: "サレヤ通りで外せない人気店。活気ある接客と居心地の良い雰囲気で、パスタや肉料理、新鮮な魚介を楽しめます。",
+                dist_quebec: "徒歩約16分",
+                tag_quebec: "ブラッスリー＆テラス • 歩行者天国",
+                resto6_title: "Le Québec — 歩行者天国エリア",
+                resto6_desc: "マセナ歩行者天国の中心にある開放的なテラス席が魅力のブラッスリー。ショッピング後のグリル料理、バーガー、地中海料理に最適です。",
+                sec_events: "今月のイベント＆お出かけガイド",
+                sec_events_sub: "旧市街からアクセスしやすいコート・ダジュールの見どころを満喫しましょう。",
+                ev_train_menton: "TERでニースから約35分",
+                ev_tram_nice: "市内＆トラム L1/L2",
+                ev_train_cannes: "TERでニースから約30分",
+                tag_menton: "レモンの街 • 東部",
+                tag_nice: "文化＆展覧会 • ニース",
+                tag_cannes: "クロワゼット＆レランス諸島 • 西部",
+                ev1_title: "マントン散策＆植物園",
+                ev1_desc: "カラフルな旧市街や新港を歩き、海を見下ろす植物園（マドンヌの温室、ヴァル・ラメ庭園）を訪れてみてください。",
+                ev2_title: "ニースの美術館＆オペラ座",
+                ev2_desc: "マティス美術館やシャガール美術館の企画展、アパートから徒歩圏内のニース・オペラ座での鑑賞を楽しめます。",
+                ev3_title: "カンヌ＆島めぐり",
+                ev3_desc: "クロワゼット通りやル・シュケ地区を散策した後は、高速船で静かなサント・マルグリット島へ。",
+                sec_practical: "周辺の実用情報",
+                trans_title: "<i class=\"fa-solid fa-tram mr-2\"></i> 交通アクセス（徒歩3〜6分）",
+                trans_desc: "SNCF駅へはトラムL1（Cathédrale - Vieille Ville）が徒歩3分。空港直通はトラムL2（Garibaldi）が徒歩6分です。",
+                link_tram: "Lignes d'Azur（トラム＆バス）",
+                link_train: "TER / SNCF 列車",
+                map_tram_l1: "トラムL1 – Cathédrale – Vieille Ville駅：Googleマップ経路",
+                map_tram_l2: "トラムL2 – Garibaldi駅：Googleマップ経路",
+                map_train_station: "鉄道駅 – Nice-Ville：Googleマップ経路",
+                help_title: "<i class=\"fa-solid fa-phone mr-2\"></i> 緊急連絡・サポート",
+                help_desc: "ご不明点やサポートが必要な際は、Booking / Airbnb のメッセージから直接ご連絡ください。",
+                footer_text: "Rue Benoît Bunico, ニース旧市街 • 素敵なご滞在のために作成しました ☀️"
             }
         };
 
         function setLanguage(lang) {
+            document.documentElement.lang = lang;
+
             document.querySelectorAll('.lang-btn').forEach(btn => {
                 btn.classList.remove('bg-azure-600', 'text-white');
                 btn.classList.add('bg-slate-800', 'text-slate-300');
             });
             const activeBtn = document.getElementById('btn-' + lang);
-            if(activeBtn) {
+            if (activeBtn) {
                 activeBtn.classList.remove('bg-slate-800', 'text-slate-300');
                 activeBtn.classList.add('bg-azure-600', 'text-white');
             }
@@ -1279,7 +1387,6 @@
 
             localStorage.setItem('preferred_lang', lang);
         }
-
 
         // ===== ACTIVITÉS DU MOIS EN COURS (Nice, Menton, Cannes, Grasse) =====
         const monthlyEvents = {
@@ -1372,7 +1479,7 @@
                         <span class="inline-block text-xs font-medium bg-white/10 text-white px-3 py-1 rounded-full">${ev.tag}</span>
                         <div class="flex items-center gap-2">
                             ${ev.info ? `<a href="${ev.info}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-white border border-white/30 px-3 py-1.5 rounded-full hover:bg-white/10 transition"><i class="fa-solid fa-circle-info"></i> Infos</a>` : ''}
-                            <a href="${ev.map}" target="_blank" rel="noopener" class="inline-flex items-center gap-1 text-xs font-semibold bg-white text-slate-900 px-3 py-1.5 rounded-full hover:bg-amber-300 transition">
+                            <a href="${ev.map}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold bg-white text-slate-900 px-3 py-1.5 rounded-full hover:bg-amber-300 transition">
                                 <i class="fa-solid fa-diamond-turn-right"></i> Itinéraire
                             </a>
                         </div>
@@ -1382,42 +1489,52 @@
             if (label) label.textContent = monthNamesFr[monthIndex];
         }
 
-        window.addEventListener('DOMContentLoaded', () => {
-            const selector = document.getElementById('month-selector');
-            const currentMonth = new Date().getMonth();
-            if (selector) {
-                selector.value = String(currentMonth);
-                selector.addEventListener('change', () => renderMonthlyEvents(parseInt(selector.value)));
-            }
-            renderMonthlyEvents(currentMonth);
-        });
+        function applyVisitCount(value) {
+            const el = document.getElementById('visit-count');
+            if (!el) return;
+            el.textContent = value ?? 'N/A';
+        }
 
         window.addEventListener('DOMContentLoaded', () => {
             const savedLang = localStorage.getItem('preferred_lang');
             if (savedLang && translations[savedLang]) {
                 setLanguage(savedLang);
             }
-        });
- </script>
-<!-- Compteur de visites -->
-<div id="visit-counter" style="position:fixed;bottom:10px;right:10px;font-size:12px;color:#666;">
-  Visites : <span id="visit-count">…</span>
-</div>
 
-<script>
-if (sessionStorage.getItem("vieux_nice_visits")) {
-  document.getElementById("visit-count").textContent = sessionStorage.getItem("vieux_nice_visits");
-} else {
-  fetch("https://compteur.marc-lapping756.workers.dev")
-    .then(r => r.json())
-    .then(data => {
-      document.getElementById("visit-count").textContent = data.count;
-      sessionStorage.setItem("vieux_nice_visits", data.count);
-    })
-    .catch(() => {
-      document.getElementById("visit-count").textContent = "N/A";
-    });
-}
-</script>
+            const selector = document.getElementById('month-selector');
+            const currentMonth = new Date().getMonth();
+            if (selector) {
+                selector.value = String(currentMonth);
+                selector.addEventListener('change', () => {
+                    renderMonthlyEvents(parseInt(selector.value, 10));
+                });
+            }
+            renderMonthlyEvents(currentMonth);
+
+            const cachedVisits = sessionStorage.getItem('vieux_nice_visits');
+            if (cachedVisits !== null) {
+                applyVisitCount(cachedVisits);
+                return;
+            }
+
+            fetch('https://compteur.marc-lapping756.workers.dev')
+                .then(r => (r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status))))
+                .then(data => {
+                    const count = data && (typeof data.count === 'number' || typeof data.count === 'string')
+                        ? String(data.count)
+                        : 'N/A';
+                    applyVisitCount(count);
+                    if (count !== 'N/A') {
+                        sessionStorage.setItem('vieux_nice_visits', count);
+                    }
+                })
+                .catch(() => applyVisitCount('N/A'));
+        });
+    </script>
+
+    <!-- Compteur de visites -->
+    <div id="visit-counter" style="position:fixed;bottom:10px;right:10px;font-size:12px;color:#666;">
+        Visites : <span id="visit-count">…</span>
+    </div>
 </body>
 </html>
